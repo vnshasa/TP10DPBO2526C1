@@ -1,13 +1,5 @@
 # TP10DPBO2526C1 — EventHub Kampus
 
-**Mata kuliah:** Desain dan Pemrograman Berorientasi Objek (DPBO)  
-**Tugas:** Tugas Praktikum 10 — Modul 11 (Model-View-ViewModel / MVVM)  
-**Nama:** Vanisha Septiani Auliaputri  
-**NIM:** 2510735  
-**Kelas:** Ilmu Komputer C1  
-**Tema aplikasi:** Pengelolaan kegiatan kampus  
-**Teknologi:** PHP Native, MySQL/MariaDB, PDO, HTML, dan CSS
-
 ## JANJI
 
 Saya *Vanisha Septiani Auliaputri* dengan *NIM 2510735* mengerjakan Tugas Praktikum 10 dalam mata kuliah Desain dan Pemrograman Berorientasi Objek untuk keberkahanNya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
