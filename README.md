@@ -265,3 +265,4 @@ TP10DPBO2526C1/
 
 ## 7. Dokumentasi
 
+https://github.com/user-attachments/assets/38cab09e-6561-450e-96be-4c75e928a927
