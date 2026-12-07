@@ -1,0 +1,12 @@
+<section class="form-panel">
+    <div class="form-panel-heading"><div class="form-icon icon-green">⌖</div><div><h2>{{FORM_TITLE}}</h2><p>{{FORM_DESCRIPTION}}</p></div></div>
+    <form class="data-form" action="index.php?entity=lokasi&action=save" method="post">
+        <input type="hidden" name="id" value="{{FORM_ID}}">
+        <div class="form-grid">
+            <div class="form-group"><label for="nama_lokasi">Nama Lokasi <span>*</span></label><input id="nama_lokasi" name="nama_lokasi" type="text" maxlength="120" placeholder="Contoh: Auditorium" value="{{NAMA_LOKASI}}" required></div>
+            <div class="form-group"><label for="gedung">Gedung / Area <span>*</span></label><input id="gedung" name="gedung" type="text" maxlength="100" placeholder="Contoh: Gedung FPMIPA A" value="{{GEDUNG}}" required></div>
+            <div class="form-group"><label for="kapasitas">Kapasitas Orang <span>*</span></label><input id="kapasitas" name="kapasitas" type="number" min="1" placeholder="Contoh: 150" value="{{KAPASITAS}}" required></div>
+        </div>
+        <div class="form-actions"><a class="button button-secondary" href="index.php?entity=lokasi">Batal</a><button class="button button-primary" type="submit">{{BUTTON_LABEL}}</button></div>
+    </form>
+</section>

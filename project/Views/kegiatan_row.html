@@ -1,0 +1,11 @@
+<tr>
+    <td class="number-cell">{{NO}}</td>
+    <td><strong class="table-primary-text">{{NAMA}}</strong></td>
+    <td>{{KATEGORI}}</td>
+    <td>{{ORGANISASI}}</td>
+    <td>{{LOKASI}}</td>
+    <td>{{TANGGAL}}</td>
+    <td class="nowrap">{{JAM}}</td>
+    <td><span class="status-pill {{STATUS_CLASS}}">{{STATUS}}</span></td>
+    <td><div class="row-actions"><a class="action-link" href="index.php?entity=kegiatan&action=edit&id={{ID}}">Ubah</a><form class="inline-form" action="index.php?entity=kegiatan&action=delete" method="post" onsubmit="return confirm('Yakin ingin menghapus kegiatan ini?');"><input type="hidden" name="id" value="{{ID}}"><button class="action-link action-delete" type="submit">Hapus</button></form></div></td>
+</tr>

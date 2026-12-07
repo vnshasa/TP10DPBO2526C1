@@ -1,0 +1,13 @@
+<section class="form-panel">
+    <div class="form-panel-heading"><div class="form-icon icon-orange">♧</div><div><h2>{{FORM_TITLE}}</h2><p>{{FORM_DESCRIPTION}}</p></div></div>
+    <form class="data-form" action="index.php?entity=organisasi&action=save" method="post">
+        <input type="hidden" name="id" value="{{FORM_ID}}">
+        <div class="form-grid">
+            <div class="form-group"><label for="nama_organisasi">Nama Organisasi <span>*</span></label><input id="nama_organisasi" name="nama_organisasi" type="text" maxlength="120" placeholder="Contoh: Himpunan Mahasiswa Ilmu Komputer" value="{{NAMA_ORGANISASI}}" required></div>
+            <div class="form-group"><label for="penanggung_jawab">Penanggung Jawab <span>*</span></label><input id="penanggung_jawab" name="penanggung_jawab" type="text" maxlength="100" placeholder="Nama ketua atau koordinator" value="{{PENANGGUNG_JAWAB}}" required></div>
+            <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" maxlength="120" placeholder="organisasi@kampus.ac.id" value="{{EMAIL}}"></div>
+            <div class="form-group"><label for="kontak">Nomor Kontak</label><input id="kontak" name="kontak" type="text" maxlength="30" placeholder="08xxxxxxxxxx" value="{{KONTAK}}"></div>
+        </div>
+        <div class="form-actions"><a class="button button-secondary" href="index.php?entity=organisasi">Batal</a><button class="button button-primary" type="submit">{{BUTTON_LABEL}}</button></div>
+    </form>
+</section>

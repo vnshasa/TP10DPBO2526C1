@@ -1,0 +1,50 @@
+<section class="stats-grid">
+    <article class="stat-card stat-primary">
+        <div class="stat-top"><span>Total Kegiatan</span><span class="stat-icon">▦</span></div>
+        <div class="stat-number">{{TOTAL_KEGIATAN}}</div>
+        <div class="stat-caption">Agenda yang tercatat</div>
+    </article>
+    <article class="stat-card">
+        <div class="stat-top"><span>Kategori</span><span class="stat-icon icon-violet">◈</span></div>
+        <div class="stat-number">{{TOTAL_KATEGORI}}</div>
+        <div class="stat-caption">Jenis kegiatan kampus</div>
+    </article>
+    <article class="stat-card">
+        <div class="stat-top"><span>Organisasi</span><span class="stat-icon icon-orange">♧</span></div>
+        <div class="stat-number">{{TOTAL_ORGANISASI}}</div>
+        <div class="stat-caption">Unit penyelenggara</div>
+    </article>
+    <article class="stat-card">
+        <div class="stat-top"><span>Lokasi</span><span class="stat-icon icon-green">⌖</span></div>
+        <div class="stat-number">{{TOTAL_LOKASI}}</div>
+        <div class="stat-caption">Tempat yang tersedia</div>
+    </article>
+</section>
+
+<section class="welcome-panel">
+    <div class="welcome-copy">
+        <span class="welcome-kicker">RAPIKAN AGENDA KAMPUSMU</span>
+        <h2>Satu ruang untuk setiap kegiatan.</h2>
+        <p>Atur kegiatan, tentukan penyelenggara, pilih lokasi, dan pantau status acara tanpa berpindah-pindah data.</p>
+        <a class="button button-light" href="index.php?entity=kegiatan&action=new">＋ Buat Kegiatan</a>
+    </div>
+    <div class="welcome-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div>
+        <div class="art-circle circle-two"></div>
+        <div class="art-calendar"><div class="calendar-top"></div><div class="calendar-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✧</div>
+    </div>
+</section>
+
+<section class="panel">
+    <div class="panel-heading">
+        <div><h2>Kegiatan Mendatang</h2><p>Agenda terdekat yang sudah terdaftar di sistem.</p></div>
+        <a class="text-link" href="index.php?entity=kegiatan">Lihat semua <span>→</span></a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>#</th><th>Nama Kegiatan</th><th>Tanggal</th><th>Penyelenggara</th><th>Lokasi</th><th>Status</th></tr></thead>
+            <tbody>{{UPCOMING_ROWS}}</tbody>
+        </table>
+    </div>
+</section>

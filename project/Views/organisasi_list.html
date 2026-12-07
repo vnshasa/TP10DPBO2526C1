@@ -1,0 +1,13 @@
+<section class="panel">
+    <div class="panel-heading">
+        <div><h2>Daftar Organisasi</h2><p>{{TOTAL_DATA}} organisasi terdaftar sebagai penyelenggara.</p></div>
+        <a class="button button-primary" href="index.php?entity=organisasi&action=new">＋ Tambah Organisasi</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>#</th><th>Nama Organisasi</th><th>Penanggung Jawab</th><th>Email</th><th>Kontak</th><th>Kegiatan</th><th>Aksi</th></tr></thead>
+            <tbody>{{TABLE_ROWS}}</tbody>
+        </table>
+    </div>
+    <div class="panel-footnote">Organisasi yang masih memiliki kegiatan tidak dapat dihapus.</div>
+</section>

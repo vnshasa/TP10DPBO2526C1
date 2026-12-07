@@ -1,0 +1,13 @@
+<section class="panel">
+    <div class="panel-heading">
+        <div><h2>Daftar Kategori</h2><p>{{TOTAL_DATA}} kategori tersimpan di dalam sistem.</p></div>
+        <a class="button button-primary" href="index.php?entity=kategori&action=new">＋ Tambah Kategori</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>#</th><th>Nama Kategori</th><th>Deskripsi</th><th>Jumlah Kegiatan</th><th>Aksi</th></tr></thead>
+            <tbody>{{TABLE_ROWS}}</tbody>
+        </table>
+    </div>
+    <div class="panel-footnote">Kategori yang sudah digunakan oleh kegiatan tidak dapat dihapus.</div>
+</section>

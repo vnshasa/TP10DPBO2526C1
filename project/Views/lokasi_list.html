@@ -1,0 +1,13 @@
+<section class="panel">
+    <div class="panel-heading">
+        <div><h2>Daftar Lokasi</h2><p>{{TOTAL_DATA}} lokasi tersedia untuk penyelenggaraan kegiatan.</p></div>
+        <a class="button button-primary" href="index.php?entity=lokasi&action=new">＋ Tambah Lokasi</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>#</th><th>Nama Lokasi</th><th>Gedung</th><th>Kapasitas</th><th>Kegiatan</th><th>Aksi</th></tr></thead>
+            <tbody>{{TABLE_ROWS}}</tbody>
+        </table>
+    </div>
+    <div class="panel-footnote">Lokasi yang masih digunakan dalam kegiatan tidak dapat dihapus.</div>
+</section>

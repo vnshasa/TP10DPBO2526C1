@@ -1,0 +1,9 @@
+<tr>
+    <td class="number-cell">{{NO}}</td>
+    <td><strong class="table-primary-text">{{NAMA}}</strong></td>
+    <td>{{PENANGGUNG_JAWAB}}</td>
+    <td class="muted-cell">{{EMAIL}}</td>
+    <td>{{KONTAK}}</td>
+    <td><span class="count-chip">{{TOTAL_KEGIATAN}}</span></td>
+    <td><div class="row-actions"><a class="action-link" href="index.php?entity=organisasi&action=edit&id={{ID}}">Ubah</a><form class="inline-form" action="index.php?entity=organisasi&action=delete" method="post" onsubmit="return confirm('Yakin ingin menghapus organisasi ini?');"><input type="hidden" name="id" value="{{ID}}"><button class="action-link action-delete" type="submit">Hapus</button></form></div></td>
+</tr>
